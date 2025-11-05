@@ -1,0 +1,247 @@
+body {
+    font-family: 'Tajawal', sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    background: #0a0a0a;
+    color: #fff;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  /* الرأس */
+  header {
+    background: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    border-bottom: 2px solid #ff003c;
+  }
+  
+  .logo {
+    float: right;
+    font-size: 28px;
+    font-weight: 900;
+    color: #fff;
+  }
+  
+  .logo span {
+    color: #ff003c;
+  }
+  
+  nav {
+    float: left;
+  }
+  
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+  }
+  
+  nav a:hover {
+    color: #ff003c;
+  }
+  
+  header::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+  
+  /* قسم البطل */
+  .hero {
+    background: url('https://images.pexels.com/photos/2261485/pexels-photo-2261485.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+  }
+  
+  .hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+  }
+  
+  .hero-content h2 {
+    font-size: 48px;
+    color: #ff003c;
+    margin-bottom: 15px;
+  }
+  
+  .hero-content p {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 30px;
+  }
+  
+  .btn {
+    background: linear-gradient(90deg, #ff003c, #ff5e00);
+    color: #fff;
+    padding: 12px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: linear-gradient(90deg, #ff5e00, #ff003c);
+    transform: scale(1.05);
+  }
+  
+  /* الأقسام */
+  section {
+    padding: 80px 0;
+  }
+  
+  h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #ff003c;
+    margin-bottom: 30px;
+  }
+  
+  /* الخدمات */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+  
+  .service-box {
+    background: #111;
+    border: 2px solid #ff003c;
+    border-radius: 10px;
+    text-align: center;
+    padding: 25px;
+    transition: 0.3s;
+  }
+  
+  .service-box:hover {
+    background: #ff003c;
+    transform: translateY(-5px);
+  }
+  
+  .service-box h3 {
+    color: #fff;
+    margin-bottom: 10px;
+  }
+  
+  .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    display: block;
+  }
+  
+  /* المدربين */
+  .trainer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .trainer {
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 270px;
+    transition: 0.3s;
+    border: 2px solid #ff003c;
+  }
+  
+  .trainer:hover {
+    transform: scale(1.05);
+  }
+  
+  .trainer img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  
+  .trainer h3 {
+    color: #ff003c;
+    margin: 10px 0 5px;
+  }
+  
+  .trainer p {
+    color: #ccc;
+    font-size: 14px;
+    padding: 0 10px 15px;
+  }
+  
+  /* الاتصال */
+  .contact {
+    text-align: center;
+    background: #111;
+    border-top: 2px solid #ff003c;
+  }
+  
+  .contact p {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 25px;
+  }
+  
+  /* التذييل */
+  footer {
+    background: #000;
+    text-align: center;
+    padding: 20px 0;
+    color: #777;
+    border-top: 1px solid #222;
+  }
+  
+  /* تجاوب */
+  @media (max-width: 768px) {
+    .logo, nav {
+      float: none;
+      text-align: center;
+    }
+  
+    nav ul li {
+      display: block;
+      margin: 10px 0;
+    }
+  
+    .hero-content h2 {
+      font-size: 32px;
+    }
+  
+    .hero-content p {
+      font-size: 16px;
+    }
+  }
+  
